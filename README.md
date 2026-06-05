@@ -1,6 +1,13 @@
 # 🦂 Scorpion Minesweeper
+![Java](https://img.shields.io/badge/Java-19-orange)
+![Maven](https://img.shields.io/badge/Maven-Build-blue)
+![JUnit](https://img.shields.io/badge/JUnit-5-green)
+![MVC](https://img.shields.io/badge/Architecture-MVC-red)
+![Swing](https://img.shields.io/badge/UI-Swing-blue)
+![Patterns](https://img.shields.io/badge/Design%20Patterns-4-purple)
+![Languages](https://img.shields.io/badge/Languages-5-success)
 
-A multiplayer Minesweeper game built in Java that combines classic gameplay with cooperative mechanics, interactive challenges, and modern software engineering practices.
+A feature-rich multiplayer Minesweeper game built in Java, combining cooperative gameplay, multilingual support, advanced statistics, and modern software engineering practices.
 
 Players compete and collaborate on separate boards while sharing lives and score. The game introduces Question Cells, Surprise Events, game statistics, multilingual support, and an administration system for managing custom question banks.
 
@@ -8,15 +15,12 @@ Players compete and collaborate on separate boards while sharing lives and score
 
 ## 🚀 Highlights
 
-- Cooperative two-player gameplay
-- Shared score and life system
-- Multiple difficulty levels
-- Question-based challenges with rewards
-- Surprise events affecting gameplay
-- Game history and statistics tracking
-- Multilingual support (English, Hebrew, Russian, Arabic, Spanish)
-- Admin panel for question management
-- Sound effects and interactive UI
+- Cooperative two-player gameplay with shared score and lives
+- Question & Surprise cells with rewards and penalties
+- Advanced game history, player statistics, filtering, and sorting
+- Multilingual support (5 languages) with Azure-powered translation
+- Admin panel for managing multilingual question banks
+- Real-time game timer, sound effects, and interactive UI
 - Automated testing with JUnit
 
 ---
