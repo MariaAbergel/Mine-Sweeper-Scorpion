@@ -26,7 +26,7 @@ Players compete and collaborate on separate boards while sharing lives and score
 - Java 19
 - Java Swing
 - MVC Architecture
-- Observer Design Pattern
+- Design Patterns (Observer, Factory, Template, Singleton)
 - Maven
 - JUnit 5
 - CSV-based persistence
